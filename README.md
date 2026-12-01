@@ -16,24 +16,8 @@ The draft version(s) of this document is accessible to SMPTE Standards Community
 
 ## Project details
 
-Contains reference implementations of SMPTE ST 2138 gRPC and RESTful APIs. Provided as containers for ease of deployment. Supports AMD64 architecture.
+This repository was established to provide containerized reference implementations of the SMPTE ST 2138 gRPC and RESTful APIs.
 
-## How to use this image
-To run the gRPC server:
+The container images associated with this repository are not currently publicly accessible.
 
-```bash
-docker run -d --name st2138-grpc -p 6254:6254 ghcr.io/smpte/st2138-b:grpc
-```
-To run the RESTful server:
-
-```bash
-docker run -d --name st2138-rest -p 443:443 ghcr.io/smpte/st2138-b:rest
-```
-
-## Docker Compose
-A `docker-compose.yml` file is provided for ease of deployment. To run both servers using Docker Compose:
-
-```bash
-git clone git@github.com:SMPTE/st2138-b
-cd st2138-b
-docker compose up -d
+For those wishing to explore ST 2138, develop clients, or test interoperability, publicly available open-source example implementations and deployment resources are maintained by Ross Video in the [Catena-deployments repository](https://github.com/rossvideo/Catena-deployments).
